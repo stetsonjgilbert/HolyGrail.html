@@ -1,0 +1,130 @@
+<body>
+
+    <header>Because it is the header, it must be positioned at the top of the page. In order to execute this, the header must stay where it is and may not move left, right, up, or down. Also, since there is no positon specified in the code, the default position is static. Static means it stays where it is and it can not be moved in any direction.</header>
+
+    <nav>The nav bar is used to look up information, which means it is important that it stays in the reader's sight. So the position we need is fixed. Fixed means it will stay in the exact position, no matter which way the reader scrolls, and it requires limitations even if it doesn't need them. This ensures that the navigation bar will always be seen and always shifted 170 px to the left and 35 px to the right.</nav>
+
+    <div>
+
+        <div class="articles">
+
+            <article>The article is positioned to be relative. Relative postioning allows an object to be always be in the locked limitations it has no matter how big or small your view of the website is. In this one, the article, no matter the view, will always be locked 15px from the top.</article>
+
+            <article>This one will always be locked 30 px to the left and 45 px from the top due to the fact it is in realtive positon.</article>
+
+        </div>
+
+    <aside>The aside is in absolute position. So, it will stay exactly where its at on a page as long as it is anchored to something. If not, it will scroll freely with the webpage. Also, it can overlap inside other sections in the webpage, if desired.</aside>
+
+    </div>
+
+    <footer>The footer must remain at the bottom of the page. In order for this to happen, it must stay at the bottom of the page. So, the best suggestion is to use fixed position, even if it requires putting unneeded limitations. Fixed also allows the footer to stay at the bottom of the webpage without it moving with the reader scrolling throught the webpage.</footer>
+<style>
+
+        header {
+
+            width: 90%;
+
+            height: 100px;
+
+            background-color: #B82300;
+
+            border: 3px solid #382120;
+
+            padding: 10px;
+
+            margin: 25px;
+
+        }
+
+
+
+        nav {
+
+            position: fixed;
+
+            width: 90%;
+
+            height: 50px;
+
+            background-color: #B80063;
+
+            position: fixed;
+
+            top: 170px;
+
+            left: 35px;
+
+        }
+
+
+
+        article {
+
+            width: 65%;
+
+            height: 200px;
+
+            background-color: #28633E;
+
+            border: 5px dashed #782A26;
+
+            position: relative;
+
+            top: 15px;
+
+        }
+
+
+
+        aside {
+
+            width: 40%;
+
+            height: 420px;
+
+            background-color: #0DB84E;
+
+            position: absolute;
+
+            left: 50%;
+
+            right: 10%;
+
+            top: 235px;
+
+        }
+
+
+
+        footer {
+
+            width: 100%;
+
+            height: 50px;
+
+            background-color: #B7140C;
+
+            position: fixed;
+
+            bottom: 0px;
+
+        }
+
+
+
+        .articles {
+
+            position: relative;
+
+            left: 30px;
+
+            top: 45px;
+
+            width: 65%;
+
+            height: 70%;
+
+        }
+
+    </style>
